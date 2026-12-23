@@ -1,0 +1,33 @@
+{
+ "n": 3927,
+ "name": "Interest Literacy Coach",
+ "function": "hands-on coach for interest & loans with weekly challenges and progress tracking",
+ "palette": "#fb923c",
+ "layout": "orbit",
+ "port": 39270,
+ "defaults": [
+  225,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  2700.0,
+  1012.5,
+  50.0,
+  1687.5
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#fb923c\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#fb923c\" opacity=\".7\"/></svg>"
+}
